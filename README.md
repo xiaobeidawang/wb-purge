@@ -8,11 +8,11 @@
 
 | 文件 | 说明 |
 | --- | --- |
-| [小北大王.exe](https://github.com/xiaobeidawang/wb-purge/releases/latest) | 单文件绿色版，约 40 MB，内嵌 Node 运行时，目标机无需安装 Node |
+| [xiaobeidawang.exe（小北大王）](https://github.com/xiaobeidawang/wb-purge/releases/latest) | 单文件绿色版，约 40 MB，内嵌 Node 运行时，目标机无需安装 Node（GitHub Release 资产名只支持 ASCII，下载后可自行改名为 `小北大王.exe`） |
 | [wb-purge-1.0.0.zip](https://github.com/xiaobeidawang/wb-purge/releases/latest) | 完整项目压缩包（含 `install.cmd` / `status.cmd` / `uninstall.cmd`） |
 | [wb-purge-skills.zip](https://github.com/xiaobeidawang/wb-purge/releases/latest) | 仅含 `wb-purge`、`wb-redteam` 两个技能目录 |
 
-**双击 `小北大王.exe` 即可安装**：自动开启 WorkBuddy「插件」入口、复制自身到配置目录、写开机启动、启动头像悬浮球、自动应用提示词注入（6/6），随后重启 WorkBuddy 生效。左键单击悬浮球打开内嵌面板，左键拖动可在 WorkBuddy 窗口内移动，右键菜单可退出。卸载：`小北大王.exe --uninstall`。
+**双击 `小北大王.exe`（下载文件名为 `xiaobeidawang.exe`，可直接运行或改名）即可安装**：自动开启 WorkBuddy「插件」入口、复制自身到配置目录、写开机启动、启动头像悬浮球、自动应用提示词注入（6/6），随后重启 WorkBuddy 生效。左键单击悬浮球打开内嵌面板，左键拖动可在 WorkBuddy 窗口内移动，右键菜单可退出。卸载：`小北大王.exe --uninstall`（或 `xiaobeidawang.exe --uninstall`）。
 
 ## 适配说明
 
