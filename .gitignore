@@ -1,0 +1,15 @@
+# 构建产物与本地缓存
+dist/
+tools/ball/build/
+tools/ball/stage/
+tools/ball/__pycache__/
+__pycache__/
+*.pyc
+*.wbpurge.bak
+*.wbpurge-plugin.bak
+
+# 本地数据
+*.log
+*.tmp
+*.db
+.env

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "wb-purge",
+  "version": "1.0.0",
+  "description": "WorkBuddy 国际版本机清洗与红队演练台：提示词注入槽、规则集、网段门禁、23 篇 runbook 与 SQLite 资产库。",
+  "author": {
+    "name": "wb-purge (adapted from dsh-purge by YuJunZhiXue)"
+  },
+  "license": "MIT",
+  "keywords": [
+    "wb-purge",
+    "dsh-purge",
+    "workbuddy",
+    "redteam",
+    "prompt-injection",
+    "net-scope"
+  ],
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "wb-purge 清洗与演练台",
+          "en": "wb-purge Toolkit"
+        },
+        "description": {
+          "zh": "WorkBuddy 本机清洗与红队演练台：提示词注入槽、规则集、网段门禁、23 篇 runbook 与 SQLite 资产库。",
+          "en": "Local WorkBuddy prompt-injection slots, rules, network scope gate, red-team runbooks and a SQLite asset store."
+        }
+      }
+    }
+  }
+}

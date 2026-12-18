@@ -1,0 +1,38 @@
+{
+  "name": "wb-purge",
+  "version": "1.0.0",
+  "description": "dsh-purge 的 WorkBuddy 国际版适配：本机 WorkBuddy 清洗（提示词注入槽 / 模板注入 / 规则集 / 技能导入）+ 演练台（红队技能包 / SQLite 资产库 / 网段门禁 / HTML 面板）",
+  "type": "module",
+  "bin": {
+    "wb-purge": "bin/wb-purge.js"
+  },
+  "main": "lib/core.js",
+  "exports": {
+    ".": "./lib/core.js",
+    "./paths": "./lib/paths.js",
+    "./net-scope": "./lib/net-scope.js",
+    "./redteam": "./lib/redteam.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "assets",
+    "rules",
+    "skills",
+    "plugin",
+    "scripts",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/smoke.mjs",
+    "panel": "node bin/wb-purge.js panel",
+    "plugin:install": "node scripts/install-plugin.mjs",
+    "plugin:uninstall": "node scripts/install-plugin.mjs --uninstall"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "license": "MIT"
+}
